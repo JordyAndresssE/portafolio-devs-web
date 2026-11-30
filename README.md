@@ -15,9 +15,9 @@ Proyecto interciclo. Aplicación web donde los programadores publican su portafo
 | Componente | Repositorio | Responsabilidad |
 | --- | --- | --- |
 | Frontend | este repositorio | Interfaz en Angular. |
-| API Jakarta EE | `portafolio-programadores-api-jakarta` | Asesorías, usuarios, proyectos y personas. |
-| API Spring Boot | `portafolio-programadores-api-spring` | Usuarios y proyectos. |
-| API FastAPI | `portafolio-programadores-notificaciones-fastapi` | Notificaciones y reportes. |
+| API Jakarta EE | `portafolio-devs-asesorias-api` | Asesorías, usuarios, proyectos y personas. |
+| API Spring Boot | `portafolio-devs-usuarios-proyectos-api` | Usuarios y proyectos. |
+| API FastAPI | `portafolio-devs-notificaciones-reportes-api` | Notificaciones y reportes. |
 
 ## Tecnologías
 
